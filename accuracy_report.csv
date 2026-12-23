@@ -1,0 +1,4 @@
+dataset,mode,num_test,accuracy_percent,bit_exact_images
+mnist,float32,10000,95.1000,N/A
+mnist,int4,10000,90.9800,10000
+mnist,int8,10000,95.1300,10000

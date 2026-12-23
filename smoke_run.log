@@ -1,0 +1,15 @@
+STAGE 1 | 784 -> 16 -> 10 | SMOKE | NumPy 2.3.5
+Epoch 01/2: loss=2.39212, val_accuracy=12.50%
+Epoch 02/2: loss=2.10583, val_accuracy=20.31%
+Float32 test accuracy: 20.00%
+INT4 signed arithmetic: 256/256 PASS
+INT4 scales calibrated; hidden right shift=7; verifying all 40 test images ...
+INT4 test accuracy: 32.50%; all 5 checkpoint arrays match bit-exactly
+INT8 signed arithmetic: 65536/65536 PASS
+INT8 scales calibrated; hidden right shift=9; verifying all 40 test images ...
+INT8 test accuracy: 20.00%; all 5 checkpoint arrays match bit-exactly
+STAGE 1 PASS | All arithmetic, network and export checks passed.
+Outputs: /workspace/scratch/1eb22e48ed32/stage1_work/MAC_FREE_STAGE1/outputs/smoke
+INT4: hashes, packing, 256 products, 40 bit-exact images, binary + MEM readback PASS; accuracy=32.50%
+INT8: hashes, packing, 65536 products, 40 bit-exact images, binary + MEM readback PASS; accuracy=20.00%
+ALL BUNDLED GOLDEN EXPORTS VERIFIED

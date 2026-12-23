@@ -1,0 +1,133 @@
+{
+  "dataset": "MNIST official test split",
+  "model": [
+    784,
+    16,
+    10
+  ],
+  "weights": 12704,
+  "biases": 26,
+  "seed": 42,
+  "test_samples": 10000,
+  "train_samples": 55000,
+  "validation_samples": 5000,
+  "float32_accuracy": 0.951,
+  "primitive_checks": {
+    "quantization_range_and_ties": "PASS",
+    "relu_scaling_rounding_saturation": "PASS",
+    "argmax_negative_scores_and_ties": "PASS"
+  },
+  "modes": {
+    "int4": {
+      "test_accuracy": 0.9098,
+      "calibration_accuracy": 0.9055,
+      "calibration_samples": 2000,
+      "arithmetic_cases": 256,
+      "arithmetic_failures": 0,
+      "checkpoints": {
+        "z1": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "relu": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "hidden": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "logits": {
+          "values_compared": 100000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "prediction": {
+          "values_compared": 10000,
+          "mismatches": 0,
+          "status": "PASS"
+        }
+      },
+      "bit_exact_images": 10000,
+      "int32_partial_bound": "PASS",
+      "export_roundtrip": "PASS",
+      "mem_samples": 100,
+      "quant_params": {
+        "bits": 4,
+        "x_scale_exp": -3,
+        "w1_scale_exp": -3,
+        "hidden_scale_exp": 1,
+        "w2_scale_exp": -3,
+        "bias1_scale_exp": -6,
+        "bias2_scale_exp": -2,
+        "logit_scale_exp": -2,
+        "hidden_right_shift": 7,
+        "zero_point": 0,
+        "quantization_rounding": "nearest, ties to even",
+        "hidden_rounding": "nearest, ties up after ReLU",
+        "argmax_ties": "lowest class index",
+        "accumulator_bits": 32
+      },
+      "ideal_serial_cycles_4pe": 12736
+    },
+    "int8": {
+      "test_accuracy": 0.9513,
+      "calibration_accuracy": 0.9555,
+      "calibration_samples": 2000,
+      "arithmetic_cases": 65536,
+      "arithmetic_failures": 0,
+      "checkpoints": {
+        "z1": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "relu": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "hidden": {
+          "values_compared": 160000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "logits": {
+          "values_compared": 100000,
+          "mismatches": 0,
+          "status": "PASS"
+        },
+        "prediction": {
+          "values_compared": 10000,
+          "mismatches": 0,
+          "status": "PASS"
+        }
+      },
+      "bit_exact_images": 10000,
+      "int32_partial_bound": "PASS",
+      "export_roundtrip": "PASS",
+      "mem_samples": 100,
+      "quant_params": {
+        "bits": 8,
+        "x_scale_exp": -7,
+        "w1_scale_exp": -5,
+        "hidden_scale_exp": -3,
+        "w2_scale_exp": -4,
+        "bias1_scale_exp": -12,
+        "bias2_scale_exp": -7,
+        "logit_scale_exp": -7,
+        "hidden_right_shift": 9,
+        "zero_point": 0,
+        "quantization_rounding": "nearest, ties to even",
+        "hidden_rounding": "nearest, ties up after ReLU",
+        "argmax_ties": "lowest class index",
+        "accumulator_bits": 32
+      },
+      "ideal_serial_cycles_4pe": 25472
+    }
+  },
+  "status": "PASS"
+}

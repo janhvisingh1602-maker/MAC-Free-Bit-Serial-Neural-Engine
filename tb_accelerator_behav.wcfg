@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_accelerator_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_accelerator" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="6.895470001 ms"></ZoomEndTime>
+      <Cursor1Time time="6.895470000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="140"></NameColumnWidth>
+      <ValueColumnWidth column_width="211"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="104" />
+   <wvobject fp_name="/tb_accelerator/dense_cmd" type="logic">
+      <obj_property name="ElementShortName">dense_cmd</obj_property>
+      <obj_property name="ObjectShortName">dense_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/zeros" type="array">
+      <obj_property name="ElementShortName">zeros[31:0]</obj_property>
+      <obj_property name="ObjectShortName">zeros[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/cost" type="array">
+      <obj_property name="ElementShortName">cost[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cost[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/skipped" type="array">
+      <obj_property name="ElementShortName">skipped[31:0]</obj_property>
+      <obj_property name="ObjectShortName">skipped[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/resetn" type="logic">
+      <obj_property name="ElementShortName">resetn</obj_property>
+      <obj_property name="ObjectShortName">resetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/sw0" type="logic">
+      <obj_property name="ElementShortName">sw0</obj_property>
+      <obj_property name="ObjectShortName">sw0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/sdata" type="array">
+      <obj_property name="ElementShortName">sdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/keep" type="array">
+      <obj_property name="ElementShortName">keep[3:0]</obj_property>
+      <obj_property name="ObjectShortName">keep[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/sv" type="logic">
+      <obj_property name="ElementShortName">sv</obj_property>
+      <obj_property name="ObjectShortName">sv</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/sl" type="logic">
+      <obj_property name="ElementShortName">sl</obj_property>
+      <obj_property name="ObjectShortName">sl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/mr" type="logic">
+      <obj_property name="ElementShortName">mr</obj_property>
+      <obj_property name="ObjectShortName">mr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/sr" type="logic">
+      <obj_property name="ElementShortName">sr</obj_property>
+      <obj_property name="ObjectShortName">sr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/mv" type="logic">
+      <obj_property name="ElementShortName">mv</obj_property>
+      <obj_property name="ObjectShortName">mv</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/ml" type="logic">
+      <obj_property name="ElementShortName">ml</obj_property>
+      <obj_property name="ObjectShortName">ml</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/md" type="array">
+      <obj_property name="ElementShortName">md[31:0]</obj_property>
+      <obj_property name="ObjectShortName">md[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/mk" type="array">
+      <obj_property name="ElementShortName">mk[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mk[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/led" type="array">
+      <obj_property name="ElementShortName">led[7:0]</obj_property>
+      <obj_property name="ObjectShortName">led[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/n" type="array">
+      <obj_property name="ElementShortName">n[31:0]</obj_property>
+      <obj_property name="ObjectShortName">n[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/fd" type="array">
+      <obj_property name="ElementShortName">fd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/rc" type="array">
+      <obj_property name="ElementShortName">rc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/k" type="array">
+      <obj_property name="ElementShortName">k[31:0]</obj_property>
+      <obj_property name="ObjectShortName">k[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/j" type="array">
+      <obj_property name="ElementShortName">j[31:0]</obj_property>
+      <obj_property name="ObjectShortName">j[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/correct4" type="array">
+      <obj_property name="ElementShortName">correct4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">correct4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/correct8" type="array">
+      <obj_property name="ElementShortName">correct8[31:0]</obj_property>
+      <obj_property name="ObjectShortName">correct8[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/total4" type="array">
+      <obj_property name="ElementShortName">total4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/total8" type="array">
+      <obj_property name="ElementShortName">total8[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total8[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/expected" type="array">
+      <obj_property name="ElementShortName">expected[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/held" type="array">
+      <obj_property name="ElementShortName">held[31:0]</obj_property>
+      <obj_property name="ObjectShortName">held[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/BASELINE" type="array">
+      <obj_property name="ElementShortName">BASELINE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BASELINE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/DENSE" type="array">
+      <obj_property name="ElementShortName">DENSE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DENSE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/TOGGLE" type="array">
+      <obj_property name="ElementShortName">TOGGLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TOGGLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/resetn" type="logic">
+      <obj_property name="ElementShortName">resetn</obj_property>
+      <obj_property name="ObjectShortName">resetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/sw0" type="logic">
+      <obj_property name="ElementShortName">sw0</obj_property>
+      <obj_property name="ObjectShortName">sw0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/led" type="array">
+      <obj_property name="ElementShortName">led[7:0]</obj_property>
+      <obj_property name="ObjectShortName">led[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/s_axis_tdata" type="array">
+      <obj_property name="ElementShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/s_axis_tkeep" type="array">
+      <obj_property name="ElementShortName">s_axis_tkeep[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tkeep[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/s_axis_tvalid" type="logic">
+      <obj_property name="ElementShortName">s_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/s_axis_tready" type="logic">
+      <obj_property name="ElementShortName">s_axis_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/s_axis_tlast" type="logic">
+      <obj_property name="ElementShortName">s_axis_tlast</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/m_axis_tdata" type="array">
+      <obj_property name="ElementShortName">m_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/m_axis_tkeep" type="array">
+      <obj_property name="ElementShortName">m_axis_tkeep[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tkeep[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/m_axis_tvalid" type="logic">
+      <obj_property name="ElementShortName">m_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/m_axis_tready" type="logic">
+      <obj_property name="ElementShortName">m_axis_tready</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/m_axis_tlast" type="logic">
+      <obj_property name="ElementShortName">m_axis_tlast</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/state" type="array">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/load_index" type="array">
+      <obj_property name="ElementShortName">load_index[13:0]</obj_property>
+      <obj_property name="ObjectShortName">load_index[13:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/load_mode" type="logic">
+      <obj_property name="ElementShortName">load_mode</obj_property>
+      <obj_property name="ObjectShortName">load_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/loaded" type="array">
+      <obj_property name="ElementShortName">loaded[1:0]</obj_property>
+      <obj_property name="ObjectShortName">loaded[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/shift4" type="array">
+      <obj_property name="ElementShortName">shift4[4:0]</obj_property>
+      <obj_property name="ObjectShortName">shift4[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/shift8" type="array">
+      <obj_property name="ElementShortName">shift8[4:0]</obj_property>
+      <obj_property name="ObjectShortName">shift8[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/bias_mem" type="array">
+      <obj_property name="ElementShortName">bias_mem[0:63][31:0]</obj_property>
+      <obj_property name="ObjectShortName">bias_mem[0:63][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/feature" type="array">
+      <obj_property name="ElementShortName">feature[9:0]</obj_property>
+      <obj_property name="ObjectShortName">feature[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/bit_index" type="array">
+      <obj_property name="ElementShortName">bit_index[2:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_index[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/label" type="array">
+      <obj_property name="ElementShortName">label[3:0]</obj_property>
+      <obj_property name="ObjectShortName">label[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/pred_reg" type="array">
+      <obj_property name="ElementShortName">pred_reg[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pred_reg[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/hidden_reg" type="array">
+      <obj_property name="ElementShortName">hidden_reg[127:0]</obj_property>
+      <obj_property name="ObjectShortName">hidden_reg[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/out_index" type="array">
+      <obj_property name="ElementShortName">out_index[4:0]</obj_property>
+      <obj_property name="ObjectShortName">out_index[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/error" type="logic">
+      <obj_property name="ElementShortName">error</obj_property>
+      <obj_property name="ObjectShortName">error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/done_reg" type="logic">
+      <obj_property name="ElementShortName">done_reg</obj_property>
+      <obj_property name="ObjectShortName">done_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/mode8" type="logic">
+      <obj_property name="ElementShortName">mode8</obj_property>
+      <obj_property name="ObjectShortName">mode8</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/accept" type="logic">
+      <obj_property name="ElementShortName">accept</obj_property>
+      <obj_property name="ObjectShortName">accept</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/valid_word" type="logic">
+      <obj_property name="ElementShortName">valid_word</obj_property>
+      <obj_property name="ObjectShortName">valid_word</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/skip_enabled" type="logic">
+      <obj_property name="ElementShortName">skip_enabled</obj_property>
+      <obj_property name="ObjectShortName">skip_enabled</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/inference_cmd" type="logic">
+      <obj_property name="ElementShortName">inference_cmd</obj_property>
+      <obj_property name="ObjectShortName">inference_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/capture" type="logic">
+      <obj_property name="ElementShortName">capture</obj_property>
+      <obj_property name="ObjectShortName">capture</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/weight_wr" type="logic">
+      <obj_property name="ElementShortName">weight_wr</obj_property>
+      <obj_property name="ObjectShortName">weight_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/act_wr" type="logic">
+      <obj_property name="ElementShortName">act_wr</obj_property>
+      <obj_property name="ObjectShortName">act_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/run" type="logic">
+      <obj_property name="ElementShortName">run</obj_property>
+      <obj_property name="ObjectShortName">run</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/last_bit" type="logic">
+      <obj_property name="ElementShortName">last_bit</obj_property>
+      <obj_property name="ObjectShortName">last_bit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/last_feature" type="logic">
+      <obj_property name="ElementShortName">last_feature</obj_property>
+      <obj_property name="ObjectShortName">last_feature</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/act" type="array">
+      <obj_property name="ElementShortName">act[7:0]</obj_property>
+      <obj_property name="ObjectShortName">act[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/x" type="array">
+      <obj_property name="ElementShortName">x[7:0]</obj_property>
+      <obj_property name="ObjectShortName">x[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/skip_now" type="logic">
+      <obj_property name="ElementShortName">skip_now</obj_property>
+      <obj_property name="ObjectShortName">skip_now</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/feature_done" type="logic">
+      <obj_property name="ElementShortName">feature_done</obj_property>
+      <obj_property name="ObjectShortName">feature_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/read_feature" type="array">
+      <obj_property name="ElementShortName">read_feature[9:0]</obj_property>
+      <obj_property name="ObjectShortName">read_feature[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/bitplane" type="array">
+      <obj_property name="ElementShortName">bitplane[15:0]</obj_property>
+      <obj_property name="ObjectShortName">bitplane[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/weights" type="array">
+      <obj_property name="ElementShortName">weights[127:0]</obj_property>
+      <obj_property name="ObjectShortName">weights[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/x_extended" type="array">
+      <obj_property name="ElementShortName">x_extended[31:0]</obj_property>
+      <obj_property name="ObjectShortName">x_extended[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/shifted_x" type="array">
+      <obj_property name="ElementShortName">shifted_x[31:0]</obj_property>
+      <obj_property name="ObjectShortName">shifted_x[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/biases" type="array">
+      <obj_property name="ElementShortName">biases[511:0]</obj_property>
+      <obj_property name="ObjectShortName">biases[511:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/sums" type="array">
+      <obj_property name="ElementShortName">sums[511:0]</obj_property>
+      <obj_property name="ObjectShortName">sums[511:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/hidden" type="array">
+      <obj_property name="ElementShortName">hidden[127:0]</obj_property>
+      <obj_property name="ObjectShortName">hidden[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/pred" type="array">
+      <obj_property name="ElementShortName">pred[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pred[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/cycles" type="array">
+      <obj_property name="ElementShortName">cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/correct" type="array">
+      <obj_property name="ElementShortName">correct[31:0]</obj_property>
+      <obj_property name="ObjectShortName">correct[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/total" type="array">
+      <obj_property name="ElementShortName">total[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/MAC_BASELINE" type="array">
+      <obj_property name="ElementShortName">MAC_BASELINE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MAC_BASELINE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/HDR" type="array">
+      <obj_property name="ElementShortName">HDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/MODEL" type="array">
+      <obj_property name="ElementShortName">MODEL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MODEL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/LABEL" type="array">
+      <obj_property name="ElementShortName">LABEL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LABEL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/INPUTS" type="array">
+      <obj_property name="ElementShortName">INPUTS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">INPUTS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/INIT1" type="array">
+      <obj_property name="ElementShortName">INIT1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">INIT1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/RUN1" type="array">
+      <obj_property name="ElementShortName">RUN1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RUN1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/ACT" type="array">
+      <obj_property name="ElementShortName">ACT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ACT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/INIT2" type="array">
+      <obj_property name="ElementShortName">INIT2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">INIT2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/RUN2" type="array">
+      <obj_property name="ElementShortName">RUN2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RUN2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/FINISH" type="array">
+      <obj_property name="ElementShortName">FINISH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">FINISH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/OUT" type="array">
+      <obj_property name="ElementShortName">OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_accelerator/dut/DROP" type="array">
+      <obj_property name="ElementShortName">DROP[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DROP[31:0]</obj_property>
+   </wvobject>
+</wave_config>

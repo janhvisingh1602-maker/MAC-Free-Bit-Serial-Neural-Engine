@@ -1,0 +1,18 @@
+test_dense_random_signed_and_bias (test_stage1.Arithmetic.test_dense_random_signed_and_bias) ... ok
+test_example_and_minimum (test_stage1.Arithmetic.test_example_and_minimum) ... ok
+test_exhaustive_int4 (test_stage1.Arithmetic.test_exhaustive_int4) ... ok
+test_exhaustive_int8 (test_stage1.Arithmetic.test_exhaustive_int8) ... ok
+test_primitives (test_stage1.Arithmetic.test_primitives) ... ok
+test_rounding_boundary (test_stage1.Arithmetic.test_rounding_boundary) ... ok
+test_export_4_and_8_bit (test_stage1.Export.test_export_4_and_8_bit) ... ok
+test_mem_twos_complement (test_stage1.Export.test_mem_twos_complement) ... ok
+test_packed_weights_and_padding (test_stage1.Export.test_packed_weights_and_padding) ... ok
+test_argmax_tie_negative (test_stage1.Network.test_argmax_tie_negative) ... ok
+test_invalid_shift (test_stage1.Network.test_invalid_shift) ... ok
+test_overflow_guard (test_stage1.Network.test_overflow_guard) ... ok
+test_random_network_both_modes (test_stage1.Network.test_random_network_both_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.215s
+
+OK

@@ -1,0 +1,6 @@
+input  5, weight -3: golden -15, serial -15
+input  3, weight  4: golden  12, serial  12
+input  2, weight  2: golden   4, serial   4
+Neuron golden output = 2
+Neuron bit-serial output = 2
+PASS

@@ -1,0 +1,3 @@
+INT4: hashes, packing, 256 products, 10000 bit-exact images, binary + MEM readback PASS; accuracy=90.98%
+INT8: hashes, packing, 65536 products, 10000 bit-exact images, binary + MEM readback PASS; accuracy=95.13%
+ALL BUNDLED GOLDEN EXPORTS VERIFIED

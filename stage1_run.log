@@ -1,0 +1,31 @@
+STAGE 1 | 784 -> 16 -> 10 | MNIST | NumPy 2.3.5
+Dataset shape / checksum verification: PASS (55k train, 5k validation, 10k test)
+Epoch 01/20: loss=0.57825, val_accuracy=91.30%
+Epoch 02/20: loss=0.25377, val_accuracy=92.90%
+Epoch 03/20: loss=0.21838, val_accuracy=93.66%
+Epoch 04/20: loss=0.19781, val_accuracy=93.78%
+Epoch 05/20: loss=0.18585, val_accuracy=94.60%
+Epoch 06/20: loss=0.17314, val_accuracy=93.96%
+Epoch 07/20: loss=0.16588, val_accuracy=94.36%
+Epoch 08/20: loss=0.15879, val_accuracy=94.64%
+Epoch 09/20: loss=0.15154, val_accuracy=94.64%
+Epoch 10/20: loss=0.14803, val_accuracy=94.62%
+Epoch 11/20: loss=0.14331, val_accuracy=94.74%
+Epoch 12/20: loss=0.14143, val_accuracy=94.88%
+Epoch 13/20: loss=0.13603, val_accuracy=94.64%
+Epoch 14/20: loss=0.13446, val_accuracy=94.58%
+Epoch 15/20: loss=0.13091, val_accuracy=94.82%
+Epoch 16/20: loss=0.12718, val_accuracy=94.90%
+Epoch 17/20: loss=0.12628, val_accuracy=94.74%
+Epoch 18/20: loss=0.12224, val_accuracy=94.78%
+Epoch 19/20: loss=0.12121, val_accuracy=95.06%
+Epoch 20/20: loss=0.11958, val_accuracy=94.58%
+Float32 test accuracy: 95.10%
+INT4 signed arithmetic: 256/256 PASS
+INT4 scales calibrated; hidden right shift=7; verifying all 10000 test images ...
+INT4 test accuracy: 90.98%; all 5 checkpoint arrays match bit-exactly
+INT8 signed arithmetic: 65536/65536 PASS
+INT8 scales calibrated; hidden right shift=9; verifying all 10000 test images ...
+INT8 test accuracy: 95.13%; all 5 checkpoint arrays match bit-exactly
+STAGE 1 PASS | All arithmetic, network and export checks passed.
+Outputs: /workspace/scratch/1eb22e48ed32/stage1_work/MAC_FREE_STAGE1/outputs/mnist
